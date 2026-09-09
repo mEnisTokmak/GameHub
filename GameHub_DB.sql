@@ -2,11 +2,11 @@
   PROJECT: GameHub - Steam-Like Game Distribution Platform
   COURSE: BYM 301 - Database Management
   GROUP MEMBERS:
-  - Ahmet Kaan ARSLAN (230601013)
-  - Muhammet Enis TOKMAK (230601010)
-  - Enver Halit EREN (230601029)
-  - Mustafa GÖK (230601032)
-  - Burak KURT (230601018)
+  - Ahmet Kaan ARSLAN
+  - Muhammet Enis TOKMAK
+  - Enver Halit EREN
+  - Mustafa GÖK
+  - Burak KURT
 */
 
 -- 1. DATABASE CREATION AND SETTINGS
